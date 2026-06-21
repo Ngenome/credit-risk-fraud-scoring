@@ -1,0 +1,10 @@
+xgboost
+lightgbm
+scikit-learn
+pandas
+numpy
+fastapi
+uvicorn
+redis
+pydantic
+joblib
